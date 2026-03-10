@@ -2,6 +2,18 @@
 
 A modern camera web app for Raspberry Pi 5 with Picamera2.
 
+## Important! ## Project Structure
+1. You will have to make directories templates and media/photos and videos
+   
+PiCam-Studio/
+├── app.py                  # Flask backend (camera, API routes)
+├── templates/
+│   └── index.html          # Frontend (HTML + CSS + JS, all-in-one)
+├── media/                  # Auto-created when you capture
+│   ├── photos/             # Saved JPG photos
+│   └── videos/             # Saved MP4 videos
+└── README.md               # You are here
+
 
 ## Features
 
@@ -54,21 +66,6 @@ $ python3 app.py
 To find your Pi's IP address:
 $ ifconfig
 $ ip -c a
-
-## Project Structure
-
-```
-pi-cam-app/
-├── app.py                  # Flask backend (camera, API routes)
-├── templates/
-│   └── index.html          # Frontend (HTML + CSS + JS, all-in-one)
-├── media/                  # Auto-created when you capture
-│   ├── photos/             # Saved JPG photos
-│   └── videos/             # Saved MP4 videos
-└── README.md               # You are here
-```
-
----
 
 ## Customization Guide
 

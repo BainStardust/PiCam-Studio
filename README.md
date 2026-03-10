@@ -3,8 +3,8 @@
 A modern camera web app for Raspberry Pi 5 with Picamera2.
 
 ## Important! ## Project Structure
-1. You will have to make directories templates and media/photos and videos
-   
+1. You will have to make directories templates and media/photos and video
+```
 PiCam-Studio/
 ├── app.py                  # Flask backend (camera, API routes)
 ├── templates/
@@ -13,6 +13,7 @@ PiCam-Studio/
 │   ├── photos/             # Saved JPG photos
 │   └── videos/             # Saved MP4 videos
 └── README.md               # You are here
+```
 
 
 ## Features
